@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Anonymous Nation — Digital Marketer and Builder from Bangladesh" width="100%" />
+<img src="assets/banner.png" alt="Anonymous Nation — App Developer from Bangladesh" width="100%" />
 
 <br />
 <br />
 
 ### Hey, I'm **Anonymous Nation** 👋
 
-**Digital marketer & builder from Bangladesh 🇧🇩** — I run **Arkonve**, a full-service digital marketing agency, and build clean, useful web tools people actually use.
+**App developer from Bangladesh 🇧🇩** — I build clean, useful apps and web tools people actually use, and run **Arkonve**.
 
 <br />
 
@@ -29,10 +29,10 @@
         <h3><a href="https://arkonve.xyz">Arkonve</a></h3>
       </div>
       <p align="center">
-        Full-service <strong>digital marketing agency</strong> — lead generation, Google Ads, Meta Ads, SEO and social media management. We turn clicks into clients.
+        <strong>Digital agency</strong> website and brand platform. We turn clicks into clients.
       </p>
       <p align="center">
-        <code>Agency</code> · <code>Lead Generation</code> · <code>SEO</code> · <code>Ads</code>
+        <code>Agency</code> · <code>Web</code> · <code>Brand</code>
       </p>
       <p align="center">
         <a href="https://arkonve.xyz"><strong>Visit Website</strong></a>
@@ -94,14 +94,22 @@
 
 <div align="center">
 
-![Lead Generation](https://img.shields.io/badge/Lead_Generation-0f172a?style=for-the-badge&logo=target&logoColor=60a5fa)
-![Google Ads](https://img.shields.io/badge/Google_Ads-0f172a?style=for-the-badge&logo=googleads&logoColor=4285F4)
-![Meta Ads](https://img.shields.io/badge/Meta_Ads-0f172a?style=for-the-badge&logo=meta&logoColor=0081FB)
-![SEO](https://img.shields.io/badge/SEO-0f172a?style=for-the-badge&logo=google&logoColor=34d399)
-![Social Media](https://img.shields.io/badge/Social_Media-0f172a?style=for-the-badge&logo=facebook&logoColor=1877F2)
-![Web Design](https://img.shields.io/badge/Web_Design-0f172a?style=for-the-badge&logo=html5&logoColor=E34F26)
-![Graphic Design](https://img.shields.io/badge/Graphic_Design-0f172a?style=for-the-badge&logo=canva&logoColor=00C4CC)
-![Video Editing](https://img.shields.io/badge/Video_Editing-0f172a?style=for-the-badge&logo=adobepremierepro&logoColor=9999FF)
+![App Developer](https://img.shields.io/badge/App_Developer-0f172a?style=for-the-badge&logo=android&logoColor=3DDC84)
+![Web Developer](https://img.shields.io/badge/Web_Developer-0f172a?style=for-the-badge&logo=html5&logoColor=E34F26)
+![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB)
+![Rust](https://img.shields.io/badge/Rust-0f172a?style=for-the-badge&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-0f172a?style=for-the-badge&logo=tauri&logoColor=FFC131)
+![Android](https://img.shields.io/badge/Android-0f172a?style=for-the-badge&logo=android&logoColor=3DDC84)
+![Windows](https://img.shields.io/badge/Windows-0f172a?style=for-the-badge&logo=windows&logoColor=0078D6)
+![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-0f172a?style=for-the-badge&logo=vercel&logoColor=white)
+![UI Design](https://img.shields.io/badge/UI_Design-0f172a?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Open Source](https://img.shields.io/badge/Open_Source-0f172a?style=for-the-badge&logo=opensourceinitiative&logoColor=3DA639)
 
 </div>
 
